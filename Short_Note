@@ -1,0 +1,59 @@
+# Machine Learning Based Predictive Maintenance
+
+## About the Project
+
+In this project, I developed a Machine Learning model to predict machine failures using sensor data.
+The main idea is to use machine parameters like temperature, rotational speed, torque and tool wear to identify whether a machine may experience a failure and what type of failure it could be.
+
+## Dataset
+
+I used the AI4I 2020 Predictive Maintenance Dataset.
+
+The dataset contains machine information such as:
+- Type
+- Air Temperature
+- Process Temperature
+- Rotational Speed
+- Torque
+- Tool Wear
+
+## Project Steps
+
+1. Data Collection: Loaded the AI4I 2020 dataset using Pandas.
+
+2. Data Preprocessing: Checked the dataset, missing values, duplicates and data types.
+
+3. EDA: Used graphs and visualizations to understand the data and machine failure patterns.
+
+4. Target Creation: Created a `Failure type` column using the available failure indicators.
+
+5. Feature Selection: Selected six machine parameters as input features.
+
+6. Model Training: Split the data into training and testing sets and trained Random Forest and Logistic Regression models.
+
+7. Model Evaluation:Evaluated the models using classification metrics.
+
+8. Model Interpretation: Used ELI5 to understand feature importance and individual predictions.
+
+9. Prediction: Tested the trained model with new machine sensor readings to predict the failure category.
+
+## Failure Categories
+
+- No Failure
+- HDF – Heat Dissipation Failure
+- PWF – Power Failure
+- OSF – Overstrain Failure
+- TWF – Tool Wear Failure
+- RNF – Random Failure
+
+## Technologies Used
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | ELI5 | Jupyter Notebook
+
+## What I Learned
+
+Through this project, I got practical experience in data preprocessing, EDA, feature selection, classification algorithms, model evaluation and predicting outcomes using new data.
+
+## Conclusion
+
+This project helped me understand how Machine Learning can be applied to predictive maintenance by using machine sensor readings to identify possible failure conditions.
